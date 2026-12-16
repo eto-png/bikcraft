@@ -32,11 +32,11 @@
   position: absolute;
   display: block;
   margin-top: 4px;
+  transition: 0.3s;
 }
 
 .menu-item a:hover::after {
   width: 100%;
-  transition: 0.3s;
 }
 
 @media (max-width: 800px) {

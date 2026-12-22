@@ -19,6 +19,8 @@
   border-radius: 4px;
   display: inline-block;
   max-width: max-content;
+  border: none;
+  cursor: pointer;
 }
 
 .btn:hover {
